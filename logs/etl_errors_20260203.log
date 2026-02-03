@@ -1,0 +1,8 @@
+2026-02-03 10:37:21 - events_etl - ERROR - Initial dump failed: (1054, "Unknown column 'c.type' in 'field list'")
+2026-02-03 10:37:21 - events_etl - ERROR - Complete initial dump failed: (1054, "Unknown column 'c.type' in 'field list'")
+2026-02-03 10:37:21 - events_etl - ERROR - Fatal error: (1054, "Unknown column 'c.type' in 'field list'")
+2026-02-03 10:40:04 - events_etl - ERROR - Error inserting batch into ClickHouse table events_data: Code: 53. Type mismatch in VALUES section. Repeat query with types_check=True for detailed info. Column event_type: required argument is not an integer
+2026-02-03 10:40:04 - events_etl - ERROR - Error inserting batch 1: Code: 53. Type mismatch in VALUES section. Repeat query with types_check=True for detailed info. Column event_type: required argument is not an integer
+2026-02-03 10:40:04 - events_etl - ERROR - Initial dump failed: Code: 53. Type mismatch in VALUES section. Repeat query with types_check=True for detailed info. Column event_type: required argument is not an integer
+2026-02-03 10:40:04 - events_etl - ERROR - Complete initial dump failed: Code: 53. Type mismatch in VALUES section. Repeat query with types_check=True for detailed info. Column event_type: required argument is not an integer
+2026-02-03 10:40:04 - events_etl - ERROR - Fatal error: Code: 53. Type mismatch in VALUES section. Repeat query with types_check=True for detailed info. Column event_type: required argument is not an integer

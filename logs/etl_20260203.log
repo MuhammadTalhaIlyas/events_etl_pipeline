@@ -1,0 +1,102 @@
+2026-02-03 10:36:41 - events_etl - INFO - ====================================================================================================
+2026-02-03 10:36:41 - events_etl - INFO - EVENTS ETL PIPELINE - DIAGNOSTIC CHECK
+2026-02-03 10:36:41 - events_etl - INFO - Working Directory: /Users/mc/Desktop/events_etl_pipeline
+2026-02-03 10:36:41 - events_etl - INFO - ====================================================================================================
+2026-02-03 10:36:41 - events_etl - INFO - 
+Checking file structure...
+2026-02-03 10:36:41 - events_etl - INFO - ✅ config/config.py
+2026-02-03 10:36:41 - events_etl - INFO - ✅ utils/logger.py
+2026-02-03 10:36:41 - events_etl - INFO - ✅ utils/checkpoint.py
+2026-02-03 10:36:41 - events_etl - INFO - ✅ utils/db_connection.py
+2026-02-03 10:36:41 - events_etl - INFO - ✅ utils/transformer.py
+2026-02-03 10:36:41 - events_etl - INFO - ✅ scripts/initial_dump_complete.py
+2026-02-03 10:36:41 - events_etl - INFO - ✅ scripts/incremental_sync.py
+2026-02-03 10:36:41 - events_etl - INFO - ✅ sql/clickhouse_schema.sql
+2026-02-03 10:36:41 - events_etl - INFO - ✅ requirements.txt
+2026-02-03 10:36:41 - events_etl - INFO - ✅ logs/ directory exists
+2026-02-03 10:36:41 - events_etl - INFO - 
+Checking Python packages...
+2026-02-03 10:36:41 - events_etl - INFO - ✅ pymysql (MySQL connector) - installed
+2026-02-03 10:36:41 - events_etl - INFO - ✅ clickhouse_driver (ClickHouse connector) - installed
+2026-02-03 10:36:41 - events_etl - INFO - Testing MySQL connection...
+2026-02-03 10:36:41 - events_etl - INFO - ✅ MySQL connection successful! Version: 9.6.0
+2026-02-03 10:36:41 - events_etl - INFO - ✅ 'orders' table found
+2026-02-03 10:36:41 - events_etl - INFO - ✅ 'order_logs' table found
+2026-02-03 10:36:41 - events_etl - INFO - ✅ 'customers' table found
+2026-02-03 10:36:41 - events_etl - INFO - 📊 Active orders count: 9,095
+2026-02-03 10:36:41 - events_etl - INFO - 📊 Active order_logs count: 10,937
+2026-02-03 10:36:41 - events_etl - INFO - 
+Testing ClickHouse connection...
+2026-02-03 10:36:41 - events_etl - INFO - ✅ ClickHouse connection successful! Version: 26.1.1.690
+2026-02-03 10:36:41 - events_etl - INFO - ✅ Database 'main_data' exists
+2026-02-03 10:36:41 - events_etl - INFO - ✅ Table 'events_data' exists
+2026-02-03 10:36:41 - events_etl - INFO - 📊 Current records in events_data: 0
+2026-02-03 10:36:41 - events_etl - INFO - 
+Checking checkpoint status...
+2026-02-03 10:36:41 - events_etl - INFO - No checkpoint file found, starting with defaults
+2026-02-03 10:36:41 - events_etl - INFO - ================================================================================
+2026-02-03 10:36:41 - events_etl - INFO - CHECKPOINT SUMMARY
+2026-02-03 10:36:41 - events_etl - INFO - ================================================================================
+2026-02-03 10:36:41 - events_etl - INFO - Last Order ID: 0
+2026-02-03 10:36:41 - events_etl - INFO - Last Order Log ID: 0
+2026-02-03 10:36:41 - events_etl - INFO - Orders Processed: 0
+2026-02-03 10:36:41 - events_etl - INFO - Order Logs Processed: 0
+2026-02-03 10:36:41 - events_etl - INFO - Initial Dump Completed: False
+2026-02-03 10:36:41 - events_etl - INFO - Last Successful Run: None
+2026-02-03 10:36:41 - events_etl - INFO - ================================================================================
+2026-02-03 10:36:41 - events_etl - INFO - 
+====================================================================================================
+2026-02-03 10:36:41 - events_etl - INFO - DIAGNOSTIC SUMMARY
+2026-02-03 10:36:41 - events_etl - INFO - ====================================================================================================
+2026-02-03 10:36:41 - events_etl - INFO - File Structure: ✅ PASSED
+2026-02-03 10:36:41 - events_etl - INFO - Python Packages: ✅ PASSED
+2026-02-03 10:36:41 - events_etl - INFO - MySQL Connection: ✅ PASSED
+2026-02-03 10:36:41 - events_etl - INFO - ClickHouse Connection: ✅ PASSED
+2026-02-03 10:36:41 - events_etl - INFO - Checkpoint Status: ✅ PASSED
+2026-02-03 10:36:41 - events_etl - INFO - ====================================================================================================
+2026-02-03 10:36:41 - events_etl - INFO - 
+🎉 All checks passed! Your ETL pipeline is ready to use.
+2026-02-03 10:36:41 - events_etl - INFO - 
+Next steps:
+2026-02-03 10:36:41 - events_etl - INFO - 1. Run initial dump: python scripts/initial_dump_complete.py
+2026-02-03 10:36:41 - events_etl - INFO - 2. Setup cron job: ./setup_cron.sh
+2026-02-03 10:37:21 - events_etl - INFO - ====================================================================================================
+2026-02-03 10:37:21 - events_etl - INFO - STARTING COMPLETE INITIAL DUMP
+2026-02-03 10:37:21 - events_etl - INFO - ====================================================================================================
+2026-02-03 10:37:21 - events_etl - INFO - No checkpoint file found, starting with defaults
+2026-02-03 10:37:21 - events_etl - INFO - 
+====================================================================================================
+2026-02-03 10:37:21 - events_etl - INFO - STEP 1: DUMPING ORDERS
+2026-02-03 10:37:21 - events_etl - INFO - ====================================================================================================
+2026-02-03 10:37:21 - events_etl - INFO - ================================================================================
+2026-02-03 10:37:21 - events_etl - INFO - STARTING INITIAL DUMP FOR ORDERS
+2026-02-03 10:37:21 - events_etl - INFO - ================================================================================
+2026-02-03 10:37:21 - events_etl - INFO - No checkpoint file found, starting with defaults
+2026-02-03 10:37:21 - events_etl - INFO - MySQL connection established successfully
+2026-02-03 10:37:21 - events_etl - INFO - Fetching orders from MySQL...
+2026-02-03 10:37:21 - events_etl - ERROR - Initial dump failed: (1054, "Unknown column 'c.type' in 'field list'")
+2026-02-03 10:37:21 - events_etl - INFO - MySQL connection closed
+2026-02-03 10:37:21 - events_etl - ERROR - Complete initial dump failed: (1054, "Unknown column 'c.type' in 'field list'")
+2026-02-03 10:37:21 - events_etl - ERROR - Fatal error: (1054, "Unknown column 'c.type' in 'field list'")
+2026-02-03 10:40:03 - events_etl - INFO - ====================================================================================================
+2026-02-03 10:40:03 - events_etl - INFO - STARTING COMPLETE INITIAL DUMP
+2026-02-03 10:40:03 - events_etl - INFO - ====================================================================================================
+2026-02-03 10:40:03 - events_etl - INFO - No checkpoint file found, starting with defaults
+2026-02-03 10:40:03 - events_etl - INFO - 
+====================================================================================================
+2026-02-03 10:40:03 - events_etl - INFO - STEP 1: DUMPING ORDERS
+2026-02-03 10:40:03 - events_etl - INFO - ====================================================================================================
+2026-02-03 10:40:03 - events_etl - INFO - ================================================================================
+2026-02-03 10:40:03 - events_etl - INFO - STARTING INITIAL DUMP FOR ORDERS
+2026-02-03 10:40:03 - events_etl - INFO - ================================================================================
+2026-02-03 10:40:03 - events_etl - INFO - No checkpoint file found, starting with defaults
+2026-02-03 10:40:03 - events_etl - INFO - MySQL connection established successfully
+2026-02-03 10:40:03 - events_etl - INFO - Fetching orders from MySQL...
+2026-02-03 10:40:04 - events_etl - INFO - Processing batch 1 with 1000 orders...
+2026-02-03 10:40:04 - events_etl - INFO - ClickHouse connection established successfully
+2026-02-03 10:40:04 - events_etl - ERROR - Error inserting batch into ClickHouse table events_data: Code: 53. Type mismatch in VALUES section. Repeat query with types_check=True for detailed info. Column event_type: required argument is not an integer
+2026-02-03 10:40:04 - events_etl - ERROR - Error inserting batch 1: Code: 53. Type mismatch in VALUES section. Repeat query with types_check=True for detailed info. Column event_type: required argument is not an integer
+2026-02-03 10:40:04 - events_etl - ERROR - Initial dump failed: Code: 53. Type mismatch in VALUES section. Repeat query with types_check=True for detailed info. Column event_type: required argument is not an integer
+2026-02-03 10:40:04 - events_etl - INFO - MySQL connection closed
+2026-02-03 10:40:04 - events_etl - ERROR - Complete initial dump failed: Code: 53. Type mismatch in VALUES section. Repeat query with types_check=True for detailed info. Column event_type: required argument is not an integer
+2026-02-03 10:40:04 - events_etl - ERROR - Fatal error: Code: 53. Type mismatch in VALUES section. Repeat query with types_check=True for detailed info. Column event_type: required argument is not an integer
